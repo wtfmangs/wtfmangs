@@ -1,3 +1,7 @@
+[![My portfolio: a taxi ride through Mumbai](https://wtfmangs.github.io/preview.jpg)](https://wtfmangs.github.io/)
+
+### 🚕 [Take the ride: wtfmangs.github.io](https://wtfmangs.github.io/)
+
 # 💫 About Me:
 🔭 I'm currently working on web-development<br>🤩 I'm interested in various data structures and algorithms<br>💪 I'm great at backend technologies, problem-solving, and gaming<br>🌱 I'm currently learning AI/ML and ReactJS<br>🤝 Open to collaborating on hackathons and team coding contests<br>🚀 Aiming to be an SDE and a good problem solver
 
