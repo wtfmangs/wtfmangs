@@ -2,9 +2,16 @@
 
 ### 🚕 [Take the ride: wtfmangs.github.io](https://wtfmangs.github.io/)
 
-# 💫 About Me:
-🔭 I'm currently working on web-development<br>🤩 I'm interested in various data structures and algorithms<br>💪 I'm great at backend technologies, problem-solving, and gaming<br>🌱 I'm currently learning AI/ML and ReactJS<br>🤝 Open to collaborating on hackathons and team coding contests<br>🚀 Aiming to be an SDE and a good problem solver
+# 👋 About me
 
+I'm a software engineer at Capgemini in Mumbai. I build AI agents with Claude, Google ADK and Gemini Enterprise, and they leave the last click to you.
+
+- 🤖 **My own agent tool:** [a lead follow-up assistant](https://github.com/wtfmangs/mcp-lead-followup). It finds leads that have gone quiet and saves a follow-up for each one as a Gmail draft. It can't send email. Only you can.
+- 🔧 **Open source:** seven pull requests merged in December 2026, in OpenTelemetry Lambda, React Starter Kit, DreamShift and TinyGo. I work with Claude Code on these.
+- 📱 **On Google Play:** [a community directory app](https://play.google.com/store/apps/details?id=com.bisanagda.samaj.directory), rated 5.0. It works offline.
+- 🎓 **Certified in 2026:** Claude Certified Architect, plus certificates from Google Cloud, Microsoft and AWS.
+- 📄 **Published:** a paper on teaching material science with augmented reality (2025).
+- 💬 **Write to me in** English, Hindi or Marathi.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umang-jain-a52264246)
